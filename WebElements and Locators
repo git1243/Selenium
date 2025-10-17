@@ -1,1 +1,25 @@
-What is a WebElement
+1. What is a WebElement?
+ -Every button, textbox, link, checkbox, etc., is a WebElement.
+ -Selenium interacts with them using methods like: driver.findElement(By.id("username")).sendKeys("John");
+   driver.findElement(By.id("username")).sendKeys("John");
+   driver.findElement(By.name("password")).sendKeys("12345");
+   driver.findElement(By.id("loginBtn")).click();
+2. Locators in Selenium(8 types)
+ -Selenium uses locators to find elements on a webpage.
+    -> id
+    -> name
+    -> className
+    -> tagName
+    -> linkText
+    -> partialLinkText
+    -> cssSelector
+    -> xpath
+3.Common webElement methods
+- click()
+- sendKeys("text")
+-getText()
+isDisplayed()
+isEnabled()
+isSelected()
+getAttribute("value")
+ 
