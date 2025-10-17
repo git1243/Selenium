@@ -1,5 +1,5 @@
 1. What is a WebElement?
- -Every button, textbox, link, checkbox, etc., is a WebElement.
+ -Every button, textbox, link, checkbox,img, text, table, Alert/popup, fileuplod field,dropdown,radiobutton,password field etc., is a WebElement.
  -Selenium interacts with them using methods like: driver.findElement(By.id("username")).sendKeys("John");
    driver.findElement(By.id("username")).sendKeys("John");
    driver.findElement(By.name("password")).sendKeys("12345");
